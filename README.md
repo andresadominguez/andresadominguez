@@ -1,4 +1,4 @@
-# 📈 Hi, I'm Andrés Domínguez — Global B2B Sales & Market Expansion Leader
+# 📈 Hi, I'm Andres Dominguez — Global B2B Sales & Market Expansion Leader
 
 I’m a commercial strategist and B2B sales leader with 8+ years of experience expanding international markets, building distributor networks, and driving revenue growth across the U.S. and Latin America.
 
